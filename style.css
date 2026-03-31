@@ -1,3 +1,31 @@
 #profiel{
     height: 100px;
 }
+#boven{
+    background-color: rgb(216, 109, 109);
+    height: 300px;
+    text-align: center;
+}
+
+img{
+    
+        margin: 2%;
+
+}
+#onder{
+        background-color: rgb(250, 248, 248);
+        display: flex;
+        grid-template-columns: repeat(2,1fr);
+        flex-direction: column;
+    }
+#links{
+            background-color: blue;
+            display: flex;
+            height: 400px;
+
+}
+#rechts{    display: flex;
+            background-color: purple;
+            height: 400px;
+
+}
