@@ -1,88 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="./style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
     <title>swishing</title>
+  </head>
 
-
-</head>
-
-<body>
+  <body>
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#"><img id="profiel" src="./download.png" alt="bomba"></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">agenda</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            hulp
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">dekking</a></li>
-                            <li><a class="dropdown-item" href="#">inruilen</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">contact</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link disabled" aria-disabled="true">over ons</a>
-                    </li>
-                </ul>
-                <form class="d-flex" role="search">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
-            </div>
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><img id="profiel" src="./download.png" alt="bomba"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">agenda</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                hulp
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">kleding regels</a></li>
+                <li><a class="dropdown-item" href="#">inruilen</a></li>
+                <li>
+                  <hr class="dropdown-divider" />
+                </li>
+                <li><a class="dropdown-item" href="#">contact</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">over ons</a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
 
-        <div id="container-fluid">
-            <div id="boven">
-                <H4>Swishing organiseert evenementen waar deelnemers hun miskopen kunnen ruilen voor die van anderen.</H4>
-                <img src="./sintmaarten.png" alt="SM">
-                <img src="./grenzen.png" alt="">
-            </div>
-            <div id="onder">
-                <div id="links">
-
-
-                </div>
-                <div id="rechts">
-+
-
-
-                </div>
-
-            </div>
-
+    <div id="alles-fluid">
+      <div id="boven">
+        <h4>
+          Swishing organiseert evenementen waar deelnemers hun miskopen kunnen
+          ruilen voor die van anderen.
+        </h4>
+        <img src="./sintmaarten.png" alt="SM" />
+        <img src="./grenzen.png" alt="" />
+      </div>
+      <div id="onder">
+        <div id="links" sclass="col-12 col-lg-6 mb-4">
+          <div><img id="gebouw" src="./download.jpg" alt="gebouw" /></div>
+          <div id="tekstLeerkrachten">
+            Het project is destijds met veel enthousiasme opgestart door Ilyas
+            Benjouhra, die als drijvende kracht en visionair achter de swishing
+            winkel stond. Zijn belangrijkste doel was om de schoolgemeenschap op
+            een tastbare manier bewuster te maken van de enorme ecologische
+            impact van de moderne mode-industrie. Door dit unieke platform te
+            creëren, wilde hij een laagdrempelig en hip alternatief bieden voor
+            de klassieke 'fast fashion' en tegelijkertijd aantonen dat
+            tweedehands kleding net heel modieus en kwaliteitsvol kan zijn.
+            Dankzij zijn visie kregen de leerlingen niet alleen theoretische
+            lessen over duurzaamheid, maar leerden ze ook de principes van de
+            circulaire economie direct in de praktijk toe te passen. Ilyas zag
+            de winkel als een centrale ontmoetingsplek op de campus waar sociale
+            verbinding, creativiteit en ecologisch engagement naadloos
+            samenkomen. Het aanhoudende succes van de winkel bewijst dat één
+            goed doordacht initiatief genoeg is om een blijvende positieve
+            mentaliteitswijziging teweeg te brengen binnen de schoolmuren. Hij
+            wilde hiermee laten zien dat elke kleine stap telt in de strijd voor
+            een betere toekomst en dat jongeren zelf de motor kunnen zijn van
+            verandering.
+          </div>
         </div>
+        <div id="rechts" class="col-12 col-lg-6 mb-4">
+          <div id="tekstGebouw">
+            De Sint-Maarten Bovenschool in Beveren staat bekend om haar
+            innovatieve aanpak, waarbij duurzaamheid en praktijkervaring hand in
+            hand gaan. Een van de meest inspirerende projecten op de campus is
+            hun eigen swishing winkel. In deze unieke winkel kunnen leerlingen
+            kleding die ze niet meer dragen inruilen voor ‘nieuwe’ tweedehands
+            stuks van medeleerlingen. Dit initiatief is niet alleen goed voor de
+            portemonnee, maar vormt ook een krachtig statement tegen de
+            wegwerpcultuur in de mode-industrie. Bovendien is de winkel een
+            ideale leerplek voor leerlingen uit richtingen zoals Moderealisatie
+            en Retail. Zij steken de handen uit de mouwen door de stock te
+            beheren, de etalage in te richten en klanten te adviseren. Zo maken
+            ze op een creatieve manier kennis met ondernemerschap en ecologisch
+            bewustzijn binnen een echte schoolse setting.
+          </div>
 
-
-
-
-</body>
-
+          <div>
+            <img id="leerkrachten" src="./mrbeast(1).jpg" alt="gebouw" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
